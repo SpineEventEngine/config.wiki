@@ -68,7 +68,7 @@ Use your credentials for GitHub, and have the Authenticator app open on your pho
 
 # Step 6. Encrypt the file
 ```bash
-$ travis encrypt-file credentials.tar t --pro
+$ travis encrypt-file credentials.tar --pro
 ```
 Don't forget the `pro` flag.
 
