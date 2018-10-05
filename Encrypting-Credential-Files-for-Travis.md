@@ -72,5 +72,8 @@ $ travis encrypt-file credentials.tar t --pro
 ```
 Don't forget the `pro` flag.
 
+_Do not_ use the `--add` flag. The command line utility does strange things to your file. One of them is that you'd lose comments.
+
 # Step 7. Update `.travis.yml`
-Copy the console output starting from `openssl` into the `before_install` stage of `.travis.yml`.
+Copy the console output starting from `openssl` into the the place of `.travis.yml` where similar instruction already present, overwriting this instruction.
+
