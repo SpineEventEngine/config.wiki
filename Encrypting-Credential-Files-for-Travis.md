@@ -57,7 +57,7 @@ You know the drill.
 # Step 5. Archive the credential files
 
 ```bash
-tar -cf credentials.tar credentials.properties deploy_key_rsa gcs-auth-key.json cloudrepo.properties my_secret_file.txt
+tar -cf credentials.tar credentials.properties deploy_key_rsa gcs-auth-key.json cloudrepo.properties
 ```
 
 # Step 4. Login to Travis
