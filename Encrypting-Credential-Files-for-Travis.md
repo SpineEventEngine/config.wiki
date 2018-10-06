@@ -66,7 +66,7 @@ travis login --com
 ```
 Use your credentials for GitHub, and have the Authenticator app open on your phone for entering the two-factor auth. code.
 
-# Step 6. Encrypt the file
+# Step 6. Encrypt the `credentials.tar` file
 ```bash
 $ travis encrypt-file credentials.tar --pro
 ```
@@ -77,3 +77,10 @@ _Do not_ use the `--add` flag. The command line utility does strange things to y
 # Step 7. Update `.travis.yml`
 Copy the console output starting from `openssl` into the the place of `.travis.yml` where similar instruction already present, overwriting this instruction.
 
+# Step 8. Check in changes
+
+Make sure that `*.properties` and other secret files are mentioned in `.gitignore`, and hence are NOT included into your commit.
+
+Your commit should have two files:
+  1. `travis.yml` with updated line starting with `- openssl`
+  2. `credentials.tar.enc`
