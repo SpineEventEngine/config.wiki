@@ -67,12 +67,14 @@ travis login --com
 Use your credentials for GitHub, and have the Authenticator app open on your phone for entering the two-factor auth. code.
 
 # Step 6. Encrypt the `credentials.tar` file
+
+IMPORTANT: Don't forget the `--pro` flag.
+
 ```bash
 $ travis encrypt-file credentials.tar --pro
 ```
-IMPORTANT: Don't forget the `pro` flag.
 
-The flag MUST be set because now we all use the same `travis-ci.com` site. Previously, the `--pro` flag differentiated open-source projects served by `travis-ci.org` site.
+The `--pro` flag MUST be set because now we all use the same `travis-ci.com` site. Previously, the flag differentiated open-source projects served by `travis-ci.org` site from closed-source project repositories.
 
 _Do not_ use the `--add` flag. The command line utility does strange things to your file. One of them is that you'd lose comments.
 
