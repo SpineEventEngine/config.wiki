@@ -70,7 +70,9 @@ Use your credentials for GitHub, and have the Authenticator app open on your pho
 ```bash
 $ travis encrypt-file credentials.tar --pro
 ```
-Don't forget the `pro` flag.
+IMPORTANT: Don't forget the `pro` flag.
+
+The flag MUST be set because now we all use the same `travis-ci.com` site. Previously, the `--pro` flag differentiated open-source projects served by `travis-ci.org` site.
 
 _Do not_ use the `--add` flag. The command line utility does strange things to your file. One of them is that you'd lose comments.
 
